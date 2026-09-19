@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDisplayName</key>
+    <string>Jarvis Mac</string>
+    <key>CFBundleExecutable</key>
+    <string>JarvisMac</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.mohdaman.jarvis</string>
+    <key>CFBundleName</key>
+    <string>Jarvis Mac</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>0.1.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>Jarvis Mac uses Apple Events to open, focus, hide, and quit apps you explicitly request.</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Jarvis Mac uses the microphone for wake-word listening and voice commands.</string>
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>Jarvis Mac converts your voice into text so it can respond to your requests.</string>
+    <key>NSScreenCaptureUsageDescription</key>
+    <string>Jarvis Mac captures the screen when you ask for a screenshot or visual context.</string>
+</dict>
+</plist>

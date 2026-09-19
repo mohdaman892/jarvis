@@ -1,0 +1,31 @@
+---
+description: Always update context.md as the final step of any task
+alwaysApply: true
+---
+
+# Update context.md After Every Task
+
+When you complete any task in this project (feature, bug fix, refactor, config change), **update `context.md` as your last operation** before finishing.
+
+## What to update
+
+1. **`Last updated` date** at the top
+2. **`Recent Changelog`** — add a dated bullet summarizing what changed
+3. **Any section affected** by the work:
+   - Architecture, API endpoints, env vars, file structure
+   - Features, known limitations, suggested next steps
+   - Voice UX behavior if frontend changed
+
+## Rules
+
+- Keep entries concise (one line per change in changelog)
+- Remove or correct stale information (don't leave outdated Swift-core references)
+- Do not bloat the file — update in place, don't duplicate sections
+- If the task was question-only with no code changes, skip the update
+
+## Example changelog entry
+
+```markdown
+### 2026-08-22
+- Added tool-call loop so voice commands can open apps via Python backend
+```

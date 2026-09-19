@@ -1,0 +1,26 @@
+# Secrets and local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Python
+backend/.venv/
+backend/**/__pycache__/
+backend/.pytest_cache/
+*.pyc
+.pytest_cache/
+
+# Swift / macOS build artifacts
+.build/
+DerivedData/
+*.dSYM/
+.DS_Store
+
+# Editor / IDE
+.idea/
+*.xcuserstate
+*.xcworkspace/
